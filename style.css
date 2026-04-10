@@ -1,0 +1,331 @@
+/* Базовые настройки и шрифты/Grundlegende Einstellungen und Schriftarten */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+main {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    max-width: 450px;
+    padding: 40px 30px;
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+h1 { 
+    text-align: center; 
+    color: #1e293b; 
+    margin-top: 0; 
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.input-label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 2px solid #e2e8f0;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    color: #334155;
+    background-color: #f8fafc;
+    transition: border-color 0.2s;
+    outline: none;
+}
+
+select:focus { border-color: #3b82f6; }
+
+button {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    margin: 12px auto;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+    transition: all 0.2s ease-in-out;
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+}
+
+button:disabled { opacity: 0.8; }
+
+#question-container {
+    min-height: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 25px;
+    background: #f8fafc;
+    border-radius: 16px;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+}
+
+#highscoreText {
+    text-align: center;
+    color: #64748b;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    font-weight: 600;
+    background: #f1f5f9;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+#result {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #10b981;
+}
+
+.progress-container { margin-top: 30px; }
+
+progress {
+    width: 100%;
+    height: 10px;
+    border-radius: 10px;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+progress::-webkit-progress-bar {
+    background-color: #e2e8f0;
+    border-radius: 10px;
+}
+
+progress::-webkit-progress-value {
+    background: linear-gradient(90deg, #10b981, #34d399);
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+/* --- СТИЛИ ДЛЯ ШАПКИ И КНОПКИ ВЫХОДА/STYLES FÜR HEADER UND EXIT-BUTTON --- */
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#counter {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #94a3b8;
+}
+
+.exit-btn {
+    width: auto;
+    margin: 0;
+    padding: 6px 12px;
+    background: transparent;
+    color: #ef4444;
+    border: 2px solid #ef4444;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    box-shadow: none;
+}
+
+.exit-btn:hover:not(:disabled) {
+    background: #ef4444;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(239, 68, 68, 0.3);
+}
+
+.fade-in { animation: fadeIn 0.4s ease-out forwards; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Адаптивность для телефонов/Responsivität für Smartphones */
+@media (max-width: 480px) {
+    body { 
+        padding: 10px; 
+        align-items: flex-start; /* Прижимаем карточку к верху, а не по центру/Wir richten die Karte oben aus, nicht zentriert */
+    }
+    main { 
+        padding: 20px 15px; /* Уменьшаем внутренние отступы карточки/Wir reduzieren die Innenabstände der Karte */
+        border-radius: 16px; 
+        margin-top: 10px; /* Небольшой отступ сверху/Kleiner Abstand oben */
+    }
+    h1 { 
+        font-size: 1.4rem; /* Уменьшаем заголовок/Überschrift verkleinern */
+        margin-bottom: 15px; 
+    }
+    .input-label {
+        font-size: 0.8rem;
+    }
+    select {
+        padding: 10px;
+        margin-bottom: 15px;
+    }
+    button { 
+        padding: 12px; /* Делаем кнопки тоньше/Wir machen die Buttons schmaler */
+        margin: 8px auto; /* Уменьшаем расстояние между кнопками/Wir reduzieren den Abstand zwischen den Buttons */
+        font-size: 1rem; 
+    }
+    #question-container { 
+        font-size: 1.1rem; 
+        min-height: 100px; /* Уменьшаем высоту блока с вопросом/Wir reduzieren die Höhe des Fragebereichs */
+        padding: 15px 10px;
+        margin-bottom: 15px;
+    }
+    .quiz-header {
+        margin-bottom: 10px;
+    }
+    .progress-container { 
+        margin-top: 15px; /* Прижимаем прогресс-бар ближе к ответам/Wir platzieren die Progressbar näher an den Antworten */
+    }
+    .stat-title {
+        font-size: 1.1rem;
+    }
+    .stat-item {
+        padding: 10px;
+        font-size: 0.85rem;
+    }
+}
+
+/* --- СТИЛИ ДЛЯ СТАТИСТИКИ/STYLES FÜR DIE STATISTIK --- */
+#stats-container {
+    margin-top: 25px;
+    text-align: left;
+    max-height: 350px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+#stats-container::-webkit-scrollbar {
+    width: 6px;
+}
+#stats-container::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+.stats-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.stat-title {
+    font-size: 1.2rem;
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.close-stats-btn {
+    width: auto !important; 
+    margin: 0 !important;
+    padding: 4px 10px !important;
+    background: #f1f5f9 !important;
+    color: #64748b !important;
+    border: 1px solid #cbd5e1 !important;
+    font-size: 0.8rem !important;
+    box-shadow: none !important;
+    border-radius: 8px !important;
+}
+
+.close-stats-btn:hover {
+    background: #e2e8f0 !important;
+    color: #0f172a !important;
+    transform: none !important;
+}
+
+.stat-item {
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    background: #f8fafc;
+    border-left: 5px solid #ccc;
+    font-size: 0.95rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.stat-correct {
+    border-left-color: #10b981;
+}
+
+.stat-wrong {
+    border-left-color: #ef4444;
+}
+
+.stat-q {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #334155;
+}
+
+.stat-ans {
+    color: #64748b;
+    line-height: 1.4;
+}
+
+.stat-ans b {
+    color: #0f172a;
+}
+
+
+
+/*  КНОПКА ТЕМНОЙ ТЕМЫ/Dark-Mode-Button  */
+.theme-btn {
+    width: 45px; height: 45px; padding: 0; margin: 0; 
+    border-radius: 50%; background: #f8fafc; border: 2px solid #e2e8f0; 
+    font-size: 1.2rem; display: flex; justify-content: center; align-items: center; 
+    box-shadow: none; color: #334155;
+}
+.theme-btn:hover { background: #e2e8f0; transform: scale(1.05); }
+
+/*  DARK THEME  */
+body.dark-theme { background: #121212; color: #e0e0e0; }
+body.dark-theme main { background: #1e1e1e; box-shadow: 0 10px 30px rgba(0,0,0,0.8); }
+body.dark-theme h1, body.dark-theme .stat-title, body.dark-theme .stat-q, body.dark-theme #counter, body.dark-theme h2 { color: #ffffff !important; }
+body.dark-theme select, body.dark-theme #question-container, body.dark-theme .stat-item, body.dark-theme #highscoreText { background: #2d2d2d; color: #ffffff; border-color: #444; }
+body.dark-theme .input-label, body.dark-theme #retryText { color: #aaa !important; }
+body.dark-theme .close-stats-btn { background: #333 !important; color: #ccc !important; border-color: #555 !important; }
+body.dark-theme #answers button { background: #2d2d2d !important; color: #fff !important; border-color: #444 !important; }
+body.dark-theme .stats-header { border-bottom-color: #444; }
+body.dark-theme .theme-btn { background: #333; border-color: #555; color: #facc15;
+  }
+

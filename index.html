@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App PWA</title>
+    <link rel="manifest" href="manifest.json">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vexflow@3.0.9/releases/vexflow-min.js"></script>
+</head>
+<body>
+
+
+
+<main>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;">
+        <h1 id="main-title" style="margin: 0;">Lernprogramm 🎓</h1>
+        <button id="themeToggle" class="theme-btn" title="Dark Mode">🌙</button>
+    </div>
+
+    <div id="setup">
+        <div id="result"></div>
+        <p id="highscoreText"></p>
+        
+        <label for="category" class="input-label">Wähle eine Kategorie:</label>
+        <select id="category">
+            <option value="web">🌐 Internet-Technologien</option>
+            <option value="mathe">📐 Mathematik (KaTeX)</option>
+            <option value="noten">🎵 Noten lernen (VexFlow)</option>
+            <option value="allgemein">🌍 Allgemeinwissen</option>
+            <option value="api">☁️ Externer Server (REST)</option>
+        </select>
+        <button id="startBtn">Quiz Starten 🚀</button>
+        <div id="stats-container"></div>
+    </div>
+
+    <div id="retryPrompt" style="display:none; text-align: center; padding: 10px 0;">
+        <h2 style="color: #1e293b; margin-top: 0;">Quiz beendet!</h2>
+        <p id="retryText" style="margin-bottom: 25px; font-size: 1.1rem; color: #64748b;"></p>
+        <button id="btnRetry" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);">🔄 Fehler wiederholen</button>
+        <button id="btnFinish" style="background: linear-gradient(135deg, #64748b 0%, #475569 100%); margin-top: 10px;">📊 Ergebnisse anzeigen</button>
+    </div>
+
+    <div id="quiz" style="display:none;">
+        <div class="quiz-header">
+            <button id="exitBtn" class="exit-btn" title="Abbrechen">❌ Beenden</button>
+            <div id="timerDisplay" style="font-weight: bold; font-size: 1.1rem;">⏳ 15</div>
+            <div id="counter"></div>
+        </div>
+        
+        <div id="question-container">
+            <div id="question"></div>
+        </div>
+        <div id="answers"></div>
+        <div class="progress-container">
+            <progress id="progress" value="0" max="100"></progress>
+        </div>
+    </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "Web Quiz Lernprogramm",
+  "short_name": "QuizApp",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "LP.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

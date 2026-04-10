@@ -1,0 +1,25 @@
+{
+  "web": [
+    {"a": "Welches Protokoll bietet HTTP?", "l": ["Digest Access", "OTP", "OAuth", "2FA"]},
+    {"a": "Was bedeutet CSS?", "l": ["Cascading Style Sheets", "Computer Style", "Color System", "Code Style"]},
+    {"a": "Welches Transportprotokoll ist zeitkritisch?", "l": ["UDP", "TCP", "HTTP", "FTP"]},
+    {"a": "Was ist die Standard-Portnummer für HTTPS?", "l": ["443", "80", "21", "22"]}
+  ],
+  "mathe": [
+    {"a": "x^2 + x^2", "l": ["2x^2", "x^4", "x^8", "2x^4"]},
+    {"a": "\\int x dx", "l": ["\\frac{1}{2}x^2", "x", "2x", "x^2"]},
+    {"a": "\\sqrt{16}", "l": ["4", "8", "2", "16"]},
+    {"a": "2+2 \\cdot 2", "l": ["6", "8", "4", "2"]}
+  ],
+  "noten": [
+    {"a": "C4", "l": ["C", "D", "E", "F"]},
+    {"a": "G4", "l": ["G", "A", "H", "C"]},
+    {"a": "E4", "l": ["E", "F", "G", "A"]},
+    {"a": "A4", "l": ["A", "H", "C", "G"]}
+  ],
+  "allgemein": [
+    {"a": "Welches Duo veröffentlichte das Album 'Discovery'?", "l": ["Daft Punk", "Justice", "Air", "Phoenix"]},
+    {"a": "Was ist die Hauptstadt von Japan?", "l": ["Tokio", "Kyoto", "Osaka", "Nagoya"]},
+    {"a": "In welchem Jahr fiel die Berliner Mauer?", "l": ["1989", "1990", "1985", "1961"]}
+  ]
+}
